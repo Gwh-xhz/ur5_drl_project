@@ -1,0 +1,20 @@
+[0.017s] Invoking command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config -- -j8 -l8
+[0.129s] Invoked command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config -- -j8 -l8
+[0.139s] Invoking command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config
+[0.145s] -- Install configuration: ""
+[0.148s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ament_index/resource_index/package_run_dependencies/ur5_custom_moveit_config
+[0.149s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ament_index/resource_index/parent_prefix_path/ur5_custom_moveit_config
+[0.149s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/environment/ament_prefix_path.sh
+[0.149s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/environment/ament_prefix_path.dsv
+[0.150s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/environment/path.sh
+[0.150s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/environment/path.dsv
+[0.150s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/local_setup.bash
+[0.150s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/local_setup.sh
+[0.150s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/local_setup.zsh
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/local_setup.dsv
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/package.dsv
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ament_index/resource_index/packages/ur5_custom_moveit_config
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/cmake/ur5_custom_moveit_configConfig.cmake
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/cmake/ur5_custom_moveit_configConfig-version.cmake
+[0.151s] -- Up-to-date: /home/gwh/ros2_projects/ur5_drl_project/install/ur5_custom_moveit_config/share/ur5_custom_moveit_config/package.xml
+[0.158s] Invoked command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config

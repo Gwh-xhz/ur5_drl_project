@@ -1,0 +1,4 @@
+Invoking command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config -- -j8 -l8
+Invoked command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config -- -j8 -l8
+Invoking command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config
+Invoked command in '/home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gwh/ros2_projects/ur5_drl_project/build/ur5_custom_moveit_config
